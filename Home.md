@@ -12,8 +12,8 @@ https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-download
 ## Установка
 1. Скачайте последнию релиз [ocap-web.zip](https://github.com/Zealot111/OCAP/releases) и распакуйте её.
 2. Откройте `option.json` 
-3. Измените поле `secret`, как при настройке игрового сервера.
-4. Измените поле `listen` на `0.0.0.0:80`.
+3. Измените поле `secret`, как при настройке игрового сервера. (`newUrlRequestSecret` в `OcapReplaySaver2.cfg.json`)
+4. Измените поле `listen` на `0.0.0.0:80`. (`newUrl` в `OcapReplaySaver2.cfg.json` нужно соотв. изменить)
 5. Запустите `ocap-webserver.exe` и откройте сайт `127.0.0.1:80`
 
 ## Добавление уже существующей карты
